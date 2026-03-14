@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/dev/android/LoginForm -type f -name \"*.gradle\" -o -name \"*.xml\" -o -name \"*.kt\" -o -name \"*.java\" -o -name \"*.json\" -o -name \"*.toml\" 2>/dev/null | head -50)",
+      "Bash(curl -sL -o \"C:/dev/android/LoginForm/gradle/wrapper/gradle-wrapper.jar\" \"https://raw.githubusercontent.com/gradle/gradle/v8.5.0/gradle/wrapper/gradle-wrapper.jar\")",
+      "Bash(chmod +x \"C:/dev/android/LoginForm/gradlew\")",
+      "Bash(cd \"C:/dev/android/LoginForm\" && ./gradlew assembleDebug --no-daemon 2>&1 | tail -30)",
+      "Bash(cd \"C:/dev/android/LoginForm\" && ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | head -50)",
+      "Bash(java -version 2>&1)",
+      "Read(//c/Program Files/Java/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(ls \"C:/Program Files/Android/Android Studio/jbr/bin/java.exe\" 2>/dev/null && \"C:/Program Files/Android/Android Studio/jbr/bin/java.exe\" -version 2>&1 || echo \"Android Studio JBR not found\")",
+      "Bash(cd \"C:/dev/android/LoginForm\" && ./gradlew assembleDebug --no-daemon 2>&1 | tail -40)",
+      "Bash(curl -sI \"https://services.gradle.org/distributions/gradle-8.14.1-bin.zip\" 2>&1 | head -5)",
+      "Bash(curl -sI \"https://services.gradle.org/distributions/gradle-8.15-bin.zip\" 2>&1 | head -3)",
+      "Bash(for v:*)",
+      "Bash(echo \"ANDROID_HOME=$ANDROID_HOME\")",
+      "Bash(echo \"ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT\")",
+      "Read(//c/dev/android/LoginForm/$LOCALAPPDATA/Android/**)",
+      "Bash(echo \"$LOCALAPPDATA\" | sed 's/\\\\\\\\/\\\\//g')",
+      "Bash(cygpath -u \"$LOCALAPPDATA/Android/Sdk\")",
+      "Bash(tree -L 3 /c/dev/android/LoginForm -I 'build|.gradle|.idea' 2>/dev/null || find /c/dev/android/LoginForm -type d -not -path '*/build*' -not -path '*/.gradle*' -not -path '*/.idea*' | head -30)",
+      "Bash(dotnet --version 2>/dev/null || echo \"dotnet not found\")",
+      "Bash(cd \"C:/dev/android/LoginForm\" && dotnet new web -n backend -o backend --no-https 2>&1)",
+      "Bash(cd \"C:/dev/android/LoginForm/backend\" && dotnet add package FluentValidation 2>&1)",
+      "Bash(cd \"C:/dev/android/LoginForm/backend\" && dotnet add package FluentValidation --source https://api.nuget.org/v3/index.json 2>&1)",
+      "Bash(cd \"C:/dev/android/LoginForm/backend\" && dotnet build 2>&1 | tail -5)",
+      "Bash(cd \"C:/dev/android/LoginForm\" && ./gradlew assembleDebug --no-daemon 2>&1 | tail -15)"
+    ]
+  }
+}
